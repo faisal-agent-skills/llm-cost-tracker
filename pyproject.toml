@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-cost-tracker"
+version = "0.1.0"
+description = "LLM cost calculator and OpenAI / Claude / Gemini API cost tracker: token costs from usage logs, model comparison, and AI API budget alerts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = [
+    "llm",
+    "openai",
+    "claude",
+    "gemini",
+    "api-cost",
+    "token-cost",
+    "cost-calculator",
+    "budget",
+]
+dependencies = []
+
+[project.scripts]
+llm-cost-tracker = "llm_cost_tracker.cli:main"
+
+[tool.setuptools]
+packages = ["llm_cost_tracker"]

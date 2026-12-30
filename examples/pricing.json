@@ -1,0 +1,12 @@
+{
+    "gpt-4o": {
+        "input_per_1m": 2.5,
+        "output_per_1m": 10.0,
+        "provider": "OpenAI"
+    },
+    "my-custom-model": {
+        "input_per_1m": "1.00",
+        "output_per_1m": "2.00",
+        "provider": "Custom"
+    }
+}
